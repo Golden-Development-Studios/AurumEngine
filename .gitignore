@@ -1,0 +1,7 @@
+# Visual Studio / CMake
+/build/
+*.exe
+*.obj
+*.pdb
+*.log
+*.vs/
